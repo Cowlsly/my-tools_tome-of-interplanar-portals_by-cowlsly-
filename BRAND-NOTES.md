@@ -19,3 +19,9 @@ Ivory `#F5F1E8` · Light ivory `#FFFCF7` · Marble `#EDE8DF` · Gold `#C9A96E` �
 ## Follow-up
 
 - Nothing until real tooling lands.
+
+## Logo artwork
+
+README header: `brand/logos/full/circle.png` (detailed circle logo), 180 px wide.
+All six real logos live under `brand/logos/`: `full/square.png`, `full/circle.png`, `full/ivory-square.png`, `simple/square.png`, `simple/circle.png`, `simple/bar.png`.
+Canonical set: `assets/logos/` in `Cowlsly-Labs/branding-cowlsly-labs`, same layout. These are the owner's real artwork; the redrawn SVGs were wrong, have been deleted and must not come back.

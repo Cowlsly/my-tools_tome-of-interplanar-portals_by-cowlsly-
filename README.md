@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/logos/master/cowlsly-labs-master-1024.png" alt="Cowlsly Labs" width="360">
+  <img src="brand/logos/full/circle.png" width="180" alt="Cowlsly Labs">
 </p>
 
 # Tome of Interplanar Portals
